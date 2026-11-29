@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule2_Crouch
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1002
+  displayText: "\uD654\uC7A5\uC2E4 \uC138\uBC88\uC9F8 \uCE78\uC5D0 \uCDA9\uBD84\uD55C
+    \uC560\uB3C4\uB97C \uD45C\uD558\uC138\uC694. \uB2F9\uC2E0\uC744 \uC704\uD55C
+    \uCDA9\uACE0\uC785\uB2C8\uB2E4."
+  mode: 1
+  veracity: 0
+  trigger:
+    action: 4
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  response:
+    action: 3
+    target:
+      kind: 4
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  deadline: 0
+  useFailTrigger: 1
+  failTrigger:
+    action: 5
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 0
+  randomRoomCount: {x: 3, y: 3}
+  excludeStartRoom: 1
+  requiredRoomIds: 00000000
+  onActivated: []
+  onTrigger: []
+  onFulfilled: []
+  onViolation:
+  - {fileID: 11400000, guid: cc8022564860b0b43875342abcc3ad8a, type: 2}
+  reactions: []
+  weight: 1
+  exclusiveGroup: 

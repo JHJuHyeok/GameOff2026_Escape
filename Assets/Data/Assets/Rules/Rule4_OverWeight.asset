@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule4_OverWeight
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1004
+  displayText: "\uCCB4\uC911\uC774 \uBB34\uAC70\uC6B4 \uC0AC\uB78C\uC740 \uC8FC\uC758\uD558\uC138\uC694.
+    '\uADF8\uAC83'\uC774 \uB2F9\uC2E0\uC744 \uBC49\uC744 \uC218\uB3C4 \uC788\uC2B5\uB2C8\uB2E4."
+  mode: 0
+  veracity: 0
+  trigger:
+    action: 4
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions:
+    - kind: 0
+      stat: 4
+      comparison: 3
+      value: 45
+      flag: 
+      item: {fileID: 0}
+      roomId: 0
+      markerId: 0
+      radius: 0
+  response:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  deadline: 5
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 0
+  randomRoomCount: {x: 3, y: 3}
+  excludeStartRoom: 1
+  requiredRoomIds: 00000000
+  onActivated: []
+  onTrigger: []
+  onFulfilled: []
+  onViolation:
+  - {fileID: 11400000, guid: 180ff8db0e0dd354fa72176fc11e7122, type: 2}
+  reactions: []
+  weight: 1
+  exclusiveGroup: 

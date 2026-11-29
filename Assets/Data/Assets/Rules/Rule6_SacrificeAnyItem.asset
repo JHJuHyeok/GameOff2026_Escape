@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule6_SacrificeAnyItem
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1006
+  displayText: "\uADF8\uAC00 \uCC3E\uC544\uC635\uB2C8\uB2E4. \uADF8\uB294 \uC774
+    \uC138\uACC4\uC758 \uBB3C\uAC74\uC744 \uBC1B\uAE30 \uC804\uAE4C\uC9C0 \uB3CC\uC544\uAC00\uC9C0
+    \uC54A\uC744 \uAC81\uB2C8\uB2E4."
+  mode: 1
+  veracity: 0
+  trigger:
+    action: 3
+    target:
+      kind: 4
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 1
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions:
+    - kind: 6
+      stat: 0
+      comparison: 0
+      value: 0
+      flag: 
+      item: {fileID: 0}
+      roomId: 0
+      markerId: 0
+      radius: 0
+  response:
+    action: 1
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions:
+    - kind: 7
+      stat: 0
+      comparison: 0
+      value: 0
+      flag: 
+      item: {fileID: 0}
+      roomId: 0
+      markerId: 0
+      radius: 3
+  deadline: 0
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 0
+  randomRoomCount: {x: 3, y: 3}
+  excludeStartRoom: 1
+  requiredRoomIds: 00000000
+  onActivated: []
+  onTrigger:
+  - {fileID: 11400000, guid: d3ff2d773004513499d971da6f564eaf, type: 2}
+  - {fileID: 11400000, guid: aacd3bf7870f45c4e92544d2f10d3c4a, type: 2}
+  onFulfilled:
+  - {fileID: 11400000, guid: 959db1584f0124948b5038237060a781, type: 2}
+  - {fileID: 11400000, guid: d6557221ecef37c4cba2c2beb969990b, type: 2}
+  onViolation: []
+  reactions: []
+  weight: 1
+  exclusiveGroup: 

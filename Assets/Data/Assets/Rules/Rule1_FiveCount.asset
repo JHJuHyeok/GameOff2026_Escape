@@ -10,21 +10,33 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
-  m_Name: Rule
+  m_Name: Rule1_FiveCount
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 0
+  ruleId: 1001
   displayText: "5\uB294 \uADF8\uAC83\uC744 \uBD80\uB974\uB294 \uC22B\uC790\uC785\uB2C8\uB2E4.
     \uAC00\uBC29\uC744 \uC0AC\uC218\uD558\uC138\uC694."
   mode: 0
   veracity: 0
   trigger:
-    action: 3
+    action: 4
     target:
-      kind: 0
+      kind: 1
       specificId: 0
       restrictFloor: 0
       floor: 0
-    conditions: []
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions:
+    - kind: 0
+      stat: 0
+      comparison: 0
+      value: 0
+      flag: 
+      item: {fileID: 0}
+      roomId: 0
+      markerId: 0
+      radius: 0
   response:
     action: 0
     target:
@@ -32,7 +44,32 @@ MonoBehaviour:
       specificId: 0
       restrictFloor: 0
       floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
     conditions: []
   deadline: 5
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 0
+  randomRoomCount: {x: 3, y: 3}
+  excludeStartRoom: 1
+  requiredRoomIds: 
+  onActivated: []
+  onTrigger: []
+  onFulfilled: []
   onViolation: []
+  reactions: []
   weight: 0.1
+  exclusiveGroup: 

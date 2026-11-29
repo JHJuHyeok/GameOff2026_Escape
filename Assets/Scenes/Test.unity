@@ -991,6 +991,7 @@ MonoBehaviour:
   ruleCount: 3
   stats: {fileID: 851870554}
   player: {fileID: 851870555}
+  map: {fileID: 0}
 --- !u!4 &835179563
 Transform:
   m_ObjectHideFlags: 0

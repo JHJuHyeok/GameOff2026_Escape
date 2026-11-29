@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule3_RandomBlackout
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1003
+  displayText: "\uAC00\uB054\uC529 \uC804\uCCB4 \uC18C\uB4F1\uC744 \uC2E4\uC2DC\uD569\uB2C8\uB2E4.
+    \uB2F9\uD669\uD558\uC9C0 \uB9C8\uC2DC\uACE0 \uBD88\uC744 \uBC1D\uD790 \uBB3C\uAC74\uC744
+    \uB4E4\uACE0 \uB2E4\uB2C8\uC138\uC694. "
+  mode: 0
+  veracity: 0
+  trigger:
+    action: 4
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 1
+      differentFromActivator: 0
+    conditions: []
+  response:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  deadline: 5
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 1
+  randomRoomCount: {x: 4, y: 5}
+  excludeStartRoom: 1
+  requiredRoomIds: 
+  onActivated: []
+  onTrigger: []
+  onFulfilled: []
+  onViolation:
+  - {fileID: 11400000, guid: 1ba8f42c47f6b4d4cbbfd294155e0489, type: 2}
+  reactions: []
+  weight: 1
+  exclusiveGroup: 
