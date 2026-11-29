@@ -25,14 +25,16 @@ namespace Ju.RuleSystem
         public TargetFilter target = new();
         public List<RuleCondition> conditions = new();
 
-        public bool Matches(RuleEvent e, RuleContext ctx)
+        public bool Matches(RuleEvent e, RuleContext ctx, HashSet<int> selectedRooms = null, ITargetable activatorTarget = null)
         {
             if (e.Action != action) return false;
-            if (!target.Matches(e.Target, e.Floor)) return false;
+            if (!target.Matches(e.Target, e.Floor, selectedRooms, activatorTarget)) return false;
             foreach (var c in conditions) if (!c.Evaluate(ctx)) return false;
             return true;
         }
     }
+
+    public enum TargetSubtype { Any, Container, Teleporter }
 
     /// ----------- 대상 필터 -----------
     [Serializable]
@@ -43,12 +45,36 @@ namespace Ju.RuleSystem
         public bool restrictFloor;
         public int floor;
 
-        public bool Matches(ITargetable t, int eventFloor)
+        [Tooltip("Kind가 Object일 때 Container / Teleporter로 한 번 더 구분")]
+        public TargetSubtype subtype = TargetSubtype.Any;
+        [Tooltip("대상이 이 규칙이 추첨한 방 중 하나일 때만 일치 (RuleDefinition.useRandomRooms와 함께 사용)")]
+        public bool useSelectedRooms;
+        [Tooltip("Obligation 응답용: 계기가 된 대상과 '다른' 대상일 때만 일치")]
+        public bool differentFromActivator;
+
+        public bool Matches(ITargetable t, int eventFloor, HashSet<int> selectedRooms = null, ITargetable activatorTarget = null)
         {
             if (restrictFloor && eventFloor != floor) return false;
-            if (t == null) return kind == TargetKind.Any && specificId != 0;
+
+            if (t == null)
+                return kind == TargetKind.Any && specificId == 0 && subtype == TargetSubtype.Any
+                       && !useSelectedRooms && !differentFromActivator;
+
             if (kind != TargetKind.Any && t.Kind != kind) return false;
             if (specificId != 0 && t.Id != specificId) return false;
+
+            switch (subtype)
+            {
+                case TargetSubtype.Container: if (t is not ContainerObject) return false; break;
+                case TargetSubtype.Teleporter: if (t is not TeleportObject) return false; break;
+            }
+
+            if (useSelectedRooms)
+            {
+                if (selectedRooms == null || t is not RoomSpace room || !selectedRooms.Contains(room.Id)) return false;
+            }
+
+            if (differentFromActivator && activatorTarget != null && ReferenceEquals(t, activatorTarget)) return false;
             return true;
         }
     }
@@ -57,21 +83,41 @@ namespace Ju.RuleSystem
     [Serializable]
     public class RuleCondition
     {
-        public enum Kind { Stat, WeightRatio, FlagOn, FlagOff }
+        public enum Kind { Stat, WeightRatio, FlagOn, FlagOff, TotalWeight, HasItem, InRoom, NearMarker }
         public Kind kind;
         public StatType stat;
         public Comparison comparison;
         public float value;
         public string flag;
 
+
+        [Tooltip("HasItem")] public ItemData item;
+        [Tooltip("InRoom")] public int roomId;
+        [Tooltip("NearMarker: WorldMarker ID와 반경")] public int markerId;
+        public float radius = 3f;
+
         public bool Evaluate(RuleContext c)
         {
             switch (kind)
             {
-                //case kind.stat:         return compare(c.stats.get(stat), comparison, value);
-                //case kind.weightratio:  return compare(c.inventory.weightratio, comparison, value);
-                //case kind.flagon:       return c.world.has(flag);
-                //case kind.flagoff:      return !c.world.has(flag);
+                case Kind.Stat: return Compare(c.Stats.Get(stat), comparison, value);
+                case Kind.WeightRatio: return Compare(c.Player.Inventories.WeightRatio, comparison, value);
+                case Kind.TotalWeight: return Compare(c.Player.Inventories.TotalWeight, comparison, value);
+                case Kind.FlagOn: return c.World.Has(flag);
+                case Kind.FlagOff: return !c.World.Has(flag);
+
+                case Kind.HasItem:
+                    if (item == null) return false;
+                    foreach (var g in c.Player.Inventories.Inventories)
+                        if (g.Contains(item)) return true;
+                    return false;
+
+                case Kind.InRoom:
+                    return c.Room != null && c.Room.Id == roomId;
+
+                case Kind.NearMarker:
+                    if (!WorldMarker.TryGet(markerId, out var m, c.Room)) return false;
+                    return ((Vector2)(c.Player.transform.position - m.position)).sqrMagnitude <= radius * radius;
             }
             return true;
         }

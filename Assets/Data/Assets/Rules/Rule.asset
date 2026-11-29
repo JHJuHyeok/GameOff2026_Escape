@@ -12,17 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 
-  displayText: 
+  ruleId: 0
+  displayText: "5\uB294 \uADF8\uAC83\uC744 \uBD80\uB974\uB294 \uC22B\uC790\uC785\uB2C8\uB2E4.
+    \uAC00\uBC29\uC744 \uC0AC\uC218\uD558\uC138\uC694."
   mode: 0
   veracity: 0
   trigger:
-    action: 0
+    action: 3
     target:
       kind: 0
       specificId: 0
-      requiredTags: []
-      excludeTags: []
       restrictFloor: 0
       floor: 0
     conditions: []
@@ -31,11 +30,9 @@ MonoBehaviour:
     target:
       kind: 0
       specificId: 0
-      requiredTags: []
-      excludeTags: []
       restrictFloor: 0
       floor: 0
     conditions: []
   deadline: 5
   onViolation: []
-  weight: 1
+  weight: 0.1
