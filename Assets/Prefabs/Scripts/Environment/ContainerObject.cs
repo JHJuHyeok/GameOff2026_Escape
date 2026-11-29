@@ -27,6 +27,12 @@ namespace Ju.Environment
         public bool IsOpen { get; private set; }
         public GridInventory Container => container ??= CreateContainer();
 
+        public void Regenerate()
+        {
+            if (IsOpen && InventoryPanel.Instance != null) InventoryPanel.Instance.CloseContainer();
+            container = CreateContainer();
+        }
+
         protected override float ExtraDuration => searchDuration;
         protected override bool IsGated => !(gateOnlyFirstOpen && opened);
 

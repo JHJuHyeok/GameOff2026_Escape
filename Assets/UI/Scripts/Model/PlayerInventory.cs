@@ -17,6 +17,7 @@ public class PlayerInventory
     public event Action<GridInventory> InventoryAdded;
     public event Action<GridInventory> InventoryRemoved;
     public event Action<ItemInstance> ItemUsed;
+    public event Action<ItemInstance> ItemDiscarded;
     public event Action WeightChanged;
 
     // ---------------- ¹«°Ô ----------------
@@ -53,6 +54,15 @@ public class PlayerInventory
                 if(inv.Contains(item.Data)) inv.Remove(item);
 
         ItemUsed?.Invoke(item);
+        return true;
+    }
+
+    public bool Discard(ItemInstance item)
+    {
+        if (item == null || item.Owner == null || !inventories.Contains(item.Owner)) return false;
+        if (!item.Owner.Remove(item)) return false;
+        PlayerController.Emit(ActionType.Drop, null);
+        ItemDiscarded?.Invoke(item);
         return true;
     }
 

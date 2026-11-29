@@ -21,6 +21,7 @@ namespace Ju.Player
 
         private PlayerStats stats;
         private int movingCount;
+        private int interactionLockCount;
 
         public int CurrentFloor { get; private set; }
         public RoomSpace CurrentSpace { get; set; }
@@ -30,7 +31,11 @@ namespace Ju.Player
         public PlayerEquipment Equipment { get; private set; }
         public PlayerStats Stats => stats;
         public bool IsDead => stats.IsDead;
-        public int MovingCount { get => movingCount; set { MovingCount = movingCount; } }
+        public int MovingCount { get => movingCount; set => movingCount = Mathf.Max(0, value); }
+
+        public bool InteractionLocked => interactionLockCount > 0;
+        public void PushInteractionLock() => interactionLockCount++;
+        public void PopInteractionLock() => interactionLockCount = Mathf.Max(0, interactionLockCount - 1);
 
         private void Awake()
         {
