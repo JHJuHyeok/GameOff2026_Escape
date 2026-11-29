@@ -13,6 +13,7 @@ namespace Ju.RuleSystem
         public Scope scope = Scope.CurrentRoom;
         [Tooltip("CurrentRoom 범위에서 대상 역할. 비우면 전부")]
         public List<TeleportRole> roles = new();
+        public bool deactivate = true;
 
         public override void Apply(RuleContext ctx, RuleEvent trigger)
         {
@@ -26,6 +27,12 @@ namespace Ju.RuleSystem
             if (room == null) return;
             foreach (var t in room.FindTeleporters())
                 if (roles.Count == 0 || roles.Contains(t.Role)) t.Unlink();
+        }
+
+        private void Cut(TeleportObject t)
+        {
+            t.Unlink();
+            if (deactivate) t.gameObject.SetActive(false);
         }
     }
 

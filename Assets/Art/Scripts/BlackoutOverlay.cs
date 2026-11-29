@@ -53,6 +53,9 @@ namespace Ju.Visual
         private float flickerMul = 1f;
         private Coroutine flickerRoutine;
 
+        private float blinkValue;
+        private Coroutine blinkRoutine;
+
         private int suppressCount;
         private float scaleTarget = 1f, scaleSmoothed = 1f;
 
@@ -165,10 +168,45 @@ namespace Ju.Visual
 
         public void ReleaseAllLights() { foreach (var l in lights) Release(l); }
 
+        public void ReleaseLightsFollowing(Transform t)
+        {
+            foreach (var l in lights) if (l.follow == t) Release(l);
+        }
+
         private static void Release(LightSource l)
         {
             float fo = Mathf.Max(l.fadeOut, 0.01f);
             if (l.remaining < 0f || l.remaining > fo) l.remaining = fo;
+        }
+
+        // ---------------- 화면 깜박임 (암전과 별개) ----------------
+        /// 화면을 불규칙하게 깜박인다. duration <= 0이면 StopBlink 전까지 계속.
+        public void Blink(float duration, float interval)
+        {
+            if (blinkRoutine != null) StopCoroutine(blinkRoutine);
+            blinkRoutine = StartCoroutine(BlinkRoutine(duration, interval));
+        }
+
+        public void StopBlink()
+        {
+            if (blinkRoutine != null) { StopCoroutine(blinkRoutine); blinkRoutine = null; }
+            blinkValue = 0f;
+        }
+
+        private IEnumerator BlinkRoutine(float duration, float interval)
+        {
+            float t = 0f;
+            bool on = false;
+            while (duration <= 0f || t < duration)
+            {
+                on = !on;
+                blinkValue = on ? maxDarkness * UnityEngine.Random.Range(0.6f, 1f) : 0f;
+                float w = Mathf.Max(0.03f, interval * UnityEngine.Random.Range(0.6f, 1.4f));
+                yield return new WaitForSeconds(w);
+                t += w;
+            }
+            blinkValue = 0f;
+            blinkRoutine = null;
         }
 
         public void BeginSuppressLights() => suppressCount++;
