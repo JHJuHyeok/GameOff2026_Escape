@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule7_GreedCheck
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1007
+  displayText: "\uC695\uB9DD \uD14C\uC2A4\uD2B8"
+  mode: 2
+  veracity: 0
+  trigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  response:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  deadline: 5
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 0
+  useRandomRooms: 0
+  randomRoomCount: {x: 3, y: 3}
+  excludeStartRoom: 1
+  requiredRoomIds: 00000000
+  onActivated: []
+  onTrigger: []
+  onFulfilled: []
+  onViolation: []
+  reactions:
+  - trigger:
+      action: 4
+      target:
+        kind: 5
+        specificId: 0
+        restrictFloor: 0
+        floor: 0
+        subtype: 0
+        useSelectedRooms: 0
+        differentFromActivator: 0
+      conditions: []
+    effects:
+    - {fileID: 11400000, guid: 8154ea16fb8705a4383190212b41c4ca, type: 2}
+  - trigger:
+      action: 1
+      target:
+        kind: 0
+        specificId: 0
+        restrictFloor: 0
+        floor: 0
+        subtype: 0
+        useSelectedRooms: 0
+        differentFromActivator: 0
+      conditions:
+      - kind: 6
+        stat: 0
+        comparison: 0
+        value: 0
+        flag: 
+        item: {fileID: 0}
+        roomId: 0
+        markerId: 0
+        radius: 0
+    effects:
+    - {fileID: 11400000, guid: 30552038f6fc4a64887814d0a08555a2, type: 2}
+  - trigger:
+      action: 5
+      target:
+        kind: 5
+        specificId: 0
+        restrictFloor: 0
+        floor: 0
+        subtype: 0
+        useSelectedRooms: 0
+        differentFromActivator: 0
+      conditions: []
+    effects:
+    - {fileID: 11400000, guid: aaca4c4ac3d691144ad81250e8f32a36, type: 2}
+    - {fileID: 11400000, guid: 5819b28254ce0f54290a038eeefc696a, type: 2}
+  weight: 1
+  exclusiveGroup: 

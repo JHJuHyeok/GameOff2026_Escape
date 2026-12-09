@@ -14,3 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDatabase
   rules:
   - {fileID: 11400000, guid: ca61288d0c63d7742a47de01ace79d37, type: 2}
+  - {fileID: 11400000, guid: 2ab7bdb638088c7439d411ab166ebfb8, type: 2}
+  - {fileID: 11400000, guid: 212a9a73becd07f47a0d3c8c69a18940, type: 2}
+  - {fileID: 11400000, guid: d7a0ee2ea8c46d74f9eeba7e2b459fc5, type: 2}
+  - {fileID: 11400000, guid: 1fe9c4c18ddd4dc49a98ce298d5d5346, type: 2}
+  - {fileID: 11400000, guid: 3f533d99f7e25c345824d396f02ed2a4, type: 2}
+  - {fileID: 11400000, guid: c9ef5f37f8e8fdf40ad89ebb9adc19de, type: 2}
+  - {fileID: 11400000, guid: b06c027f203067347a68ab3cdd62161a, type: 2}
+  - {fileID: 11400000, guid: 2d76d1884b471984e8365f84588f49ac, type: 2}
+  - {fileID: 11400000, guid: 80d64aa38507c274b9f2fdcd44c8077f, type: 2}

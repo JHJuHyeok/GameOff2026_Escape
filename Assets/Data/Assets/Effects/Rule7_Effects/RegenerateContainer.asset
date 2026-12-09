@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f861eb15ccb4784887e471a4cb52698, type: 3}
+  m_Name: RegenerateContainer
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RegenerateContainerEffect
+  designerNote: "\uD2B9\uC815 \uCEE8\uD14C\uC774\uB108 \uB0B4\uBD80 \uC544\uC774\uD15C
+    \uC7AC\uAD6C\uC131"
+  containerId: 0

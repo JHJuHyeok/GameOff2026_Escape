@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3366f0d9d557524cab302f88a160709, type: 3}
+  m_Name: Seq_BoLiMip
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.SequenceEffect
+  designerNote: 
+  steps:
+  - effect: {fileID: 11400000, guid: 65cb6e4dc0ef80744939a75fb8a21f4b, type: 2}
+    delay: 600
+  - effect: {fileID: 11400000, guid: ba243f84f12e9884a8b3e6b3737970ae, type: 2}
+    delay: 0
+  - effect: {fileID: 11400000, guid: 400f47c0c908c7c46bc8e17dce92ed94, type: 2}
+    delay: 0

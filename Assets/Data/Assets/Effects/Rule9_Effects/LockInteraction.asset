@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 423ceb622b8eb9745aaf7ad84221cada, type: 3}
+  m_Name: LockInteraction
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.LockInteractionEffect
+  designerNote: 
+  duration: 10
+  cancleCurrent: 1

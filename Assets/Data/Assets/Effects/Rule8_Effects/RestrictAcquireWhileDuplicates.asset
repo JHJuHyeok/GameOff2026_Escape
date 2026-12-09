@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0be9d064ed06fdd4b885d4d8fb586fc6, type: 3}
+  m_Name: RestrictAcquireWhileDuplicates
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RestrictAcquireWhileDuplicatesEffect
+  designerNote: "\uAC19\uC740 \uBB3C\uAC74 3\uAC1C \uC774\uC0C1 \uC2DC Use \uC544\uC774\uD15C
+    \uD68D\uB4DD \uC81C\uD55C"
+  blockedType: 1
+  duplicateThreshold: 3
+  reasonText: "\uAC19\uC740 \uBB3C\uAC74\uC774 \uB9CE\uC2B5\uB2C8\uB2E4."

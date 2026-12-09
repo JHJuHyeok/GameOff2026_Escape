@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
+  m_Name: Rule10_Flicker
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
+  ruleId: 1010
+  displayText: "\uC554\uC804\uD558\uB294 \uBC29\uC740 \uD53C\uD558\uAE30, \uC548
+    \uAC00\uBA74 \uBC30\uACE0\uD514 0"
+  mode: 1
+  veracity: 0
+  trigger:
+    action: 4
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 1
+      differentFromActivator: 0
+    conditions: []
+  response:
+    action: 4
+    target:
+      kind: 5
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 1
+    conditions: []
+  deadline: 5
+  useFailTrigger: 0
+  failTrigger:
+    action: 0
+    target:
+      kind: 0
+      specificId: 0
+      restrictFloor: 0
+      floor: 0
+      subtype: 0
+      useSelectedRooms: 0
+      differentFromActivator: 0
+    conditions: []
+  repeat: 1
+  useRandomRooms: 1
+  randomRoomCount: {x: 3, y: 4}
+  excludeStartRoom: 1
+  requiredRoomIds: 
+  onActivated: []
+  onTrigger:
+  - {fileID: 11400000, guid: 5e0e2889809d254428e302fd7a73011f, type: 2}
+  onFulfilled:
+  - {fileID: 11400000, guid: 0f62539830fc3074fbf78b61a5b5bd78, type: 2}
+  onViolation:
+  - {fileID: 11400000, guid: 626dedd540b3fb049b509113be12dcaa, type: 2}
+  - {fileID: 11400000, guid: 0f62539830fc3074fbf78b61a5b5bd78, type: 2}
+  reactions: []
+  weight: 1
+  exclusiveGroup: 
