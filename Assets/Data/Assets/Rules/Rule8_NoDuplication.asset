@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule8_NoDuplication
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1008
+  ruleId: 7008
   displayText: "\uC911\uBCF5 \uC544\uC774\uD15C \uB2E4\uC218 \uC2DC \uC0AC\uC6A9
     \uC544\uC774\uD15C \uD68D\uB4DD \uC81C\uD55C"
   mode: 2

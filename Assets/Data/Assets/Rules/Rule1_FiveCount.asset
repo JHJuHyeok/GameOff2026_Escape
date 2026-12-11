@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule1_FiveCount
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1001
+  ruleId: 7001
   displayText: "5\uB294 \uADF8\uAC83\uC744 \uBD80\uB974\uB294 \uC22B\uC790\uC785\uB2C8\uB2E4.
     \uAC00\uBC29\uC744 \uC0AC\uC218\uD558\uC138\uC694."
   mode: 0

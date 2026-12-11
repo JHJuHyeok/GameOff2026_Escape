@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3180e619fa090b64aa0b786340a377d3, type: 3}
+  m_Name: IU_PerfumeTissue
+  m_EditorClassIdentifier: Assembly-CSharp::BasicItemData
+  Id: 1401
+  ItemName: Perfume tissue
+  Icon: {fileID: 8674578058276220549, guid: 925bbb4b0aa931c4eb01f1d858b77b14, type: 3}
+  Weight: 0.1
+  Durability: 1
+  Price: 2
+  type: 1
+  description: Using one sheet reduces stress a little.
+  Shape:
+    Width: 1
+    Height: 1
+    Filled: 01
+  CanRotate: 1
+  useEffects:
+  - {fileID: 11400000, guid: 2cfb725cb2b336045b5299531754aa3f, type: 2}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3180e619fa090b64aa0b786340a377d3, type: 3}
+  m_Name: I_HeadsetBox
+  m_EditorClassIdentifier: Assembly-CSharp::BasicItemData
+  Id: 1603
+  ItemName: Headset box
+  Icon: {fileID: -1392884481163146417, guid: d7cdd95b8844e0546a0d3a4faa0f995b, type: 3}
+  Weight: 0.8
+  Durability: 1
+  Price: 220
+  type: 2
+  description: Premium office equipment in a packaging box.
+  Shape:
+    Width: 3
+    Height: 2
+    Filled: 010101010101
+  CanRotate: 1
+  useEffects: []

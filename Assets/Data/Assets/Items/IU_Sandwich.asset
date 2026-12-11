@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3180e619fa090b64aa0b786340a377d3, type: 3}
+  m_Name: IU_Sandwich
+  m_EditorClassIdentifier: Assembly-CSharp::BasicItemData
+  Id: 1102
+  ItemName: Sandwich
+  Icon: {fileID: -6405189625795485184, guid: 559e4d3acd4bc0d4aa682b9470286de8, type: 3}
+  Weight: 0.4
+  Durability: 1
+  Price: 5
+  type: 1
+  description: A sealed meal. Usually reduces hunger.
+  Shape:
+    Width: 1
+    Height: 1
+    Filled: 01
+  CanRotate: 1
+  useEffects:
+  - {fileID: 11400000, guid: 576de69da0e36a04b87c6ab92b194a71, type: 2}

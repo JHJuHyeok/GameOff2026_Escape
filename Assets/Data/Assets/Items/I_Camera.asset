@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3180e619fa090b64aa0b786340a377d3, type: 3}
+  m_Name: I_Camera
+  m_EditorClassIdentifier: Assembly-CSharp::BasicItemData
+  Id: 1702
+  ItemName: Camera
+  Icon: {fileID: -4566190091907096745, guid: aee8e574e8ab90e449108b354e0ed919, type: 3}
+  Weight: 1
+  Durability: 1
+  Price: 300
+  type: 2
+  description: Event recording equipment.
+  Shape:
+    Width: 2
+    Height: 2
+    Filled: 01010101
+  CanRotate: 1
+  useEffects: []

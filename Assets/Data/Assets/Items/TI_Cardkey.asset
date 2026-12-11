@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67aa022180433154480d659706ae8eae, type: 3}
+  m_Name: TI_Cardkey
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Player.ToolItemData
+  Id: 1922
+  ItemName: Card key
+  Icon: {fileID: 8951627111338826005, guid: cee24e40a101e36449acf7526cf7e2a2, type: 3}
+  Weight: 0.1
+  Durability: 1
+  Price: 1
+  type: 0
+  description: Which door can be opened with this.
+  Shape:
+    Width: 1
+    Height: 1
+    Filled: 01
+  CanRotate: 1
+  useEffects: []
+  staminaCost: 0
+  consumeDurability: 0

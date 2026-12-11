@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule4_OverWeight
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1004
+  ruleId: 7004
   displayText: "\uCCB4\uC911\uC774 \uBB34\uAC70\uC6B4 \uC0AC\uB78C\uC740 \uC8FC\uC758\uD558\uC138\uC694.
     '\uADF8\uAC83'\uC774 \uB2F9\uC2E0\uC744 \uBC49\uC744 \uC218\uB3C4 \uC788\uC2B5\uB2C8\uB2E4."
   mode: 0

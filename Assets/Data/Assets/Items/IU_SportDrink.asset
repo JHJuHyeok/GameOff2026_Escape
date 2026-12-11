@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3180e619fa090b64aa0b786340a377d3, type: 3}
+  m_Name: IU_SportDrink
+  m_EditorClassIdentifier: Assembly-CSharp::BasicItemData
+  Id: 1203
+  ItemName: Sport drink
+  Icon: {fileID: -8552168959035991392, guid: 181c989575f23c143af2cd7836bcbe69, type: 3}
+  Weight: 1
+  Durability: 1
+  Price: 12
+  type: 1
+  description: Significantly reduce thirst.
+  Shape:
+    Width: 1
+    Height: 3
+    Filled: 010101
+  CanRotate: 1
+  useEffects:
+  - {fileID: 11400000, guid: 7dcdccb05e2101e428fcfa994c158a0a, type: 2}

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule7_GreedCheck
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1007
+  ruleId: 7007
   displayText: "\uC695\uB9DD \uD14C\uC2A4\uD2B8"
   mode: 2
   veracity: 0

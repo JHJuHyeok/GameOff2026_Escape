@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule9_TenMin
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1009
+  ruleId: 7009
   displayText: "10\uBD84 \uD328\uB110\uD2F0"
   mode: 2
   veracity: 0

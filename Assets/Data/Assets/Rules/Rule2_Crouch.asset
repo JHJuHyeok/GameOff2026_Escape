@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule2_Crouch
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1002
+  ruleId: 7002
   displayText: "\uD654\uC7A5\uC2E4 \uC138\uBC88\uC9F8 \uCE78\uC5D0 \uCDA9\uBD84\uD55C
     \uC560\uB3C4\uB97C \uD45C\uD558\uC138\uC694. \uB2F9\uC2E0\uC744 \uC704\uD55C
     \uCDA9\uACE0\uC785\uB2C8\uB2E4."

@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d9a08569cd4181546977bf067740e5d8, type: 3}
-  m_Name: ModifyHunger5
+  m_Name: ModifyStress-8
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.ModifyStatEffect
-  designerNote: Hunger +5
-  stat: 0
-  amount: 5
+  designerNote: Stress -8
+  stat: 3
+  amount: -8

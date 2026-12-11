@@ -4,9 +4,9 @@ using Ju.RuleSystem;
 
 public enum ItemType { Expendable, Use, Luxury }
 
-//[CreateAssetMenu(menuName = "Data/Item Data", fileName = "NewItem")]
 public abstract class ItemData : ScriptableObject
 {
+    public int Id;
     public string ItemName;
     public Sprite Icon;
     [Min(0f)] public float Weight = 1f;     // ¹«°Ô

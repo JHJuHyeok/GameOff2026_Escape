@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule6_SacrificeAnyItem
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1006
+  ruleId: 7006
   displayText: "\uADF8\uAC00 \uCC3E\uC544\uC635\uB2C8\uB2E4. \uADF8\uB294 \uC774
     \uC138\uACC4\uC758 \uBB3C\uAC74\uC744 \uBC1B\uAE30 \uC804\uAE4C\uC9C0 \uB3CC\uC544\uAC00\uC9C0
     \uC54A\uC744 \uAC81\uB2C8\uB2E4."

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bcf53a50d4b16747a7d54698815da56, type: 3}
   m_Name: Rule10_Flicker
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.RuleDefinition
-  ruleId: 1010
+  ruleId: 7010
   displayText: "\uC554\uC804\uD558\uB294 \uBC29\uC740 \uD53C\uD558\uAE30, \uC548
     \uAC00\uBA74 \uBC30\uACE0\uD514 0"
   mode: 1
