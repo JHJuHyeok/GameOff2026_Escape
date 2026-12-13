@@ -188,7 +188,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
@@ -1061,7 +1061,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}

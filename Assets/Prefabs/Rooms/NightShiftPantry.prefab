@@ -155,7 +155,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
@@ -759,7 +759,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1437413694906171140}
   - component: {fileID: 689647754779873571}
-  - component: {fileID: 2736313739194092733}
   m_Layer: 0
   m_Name: NightShiftPantry_S05-08
   m_TagString: Untagged
@@ -845,22 +844,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &2736313739194092733
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 804255895224758993}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &883319208729790448
 GameObject:
   m_ObjectHideFlags: 0
@@ -1016,7 +999,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
@@ -1320,6 +1303,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2770093923726308748}
   - component: {fileID: 8359689185276154061}
+  - component: {fileID: 7414777136143041550}
   m_Layer: 0
   m_Name: NightShiftPantry
   m_TagString: Untagged
@@ -1390,6 +1374,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 38.5, y: 11}
   m_EdgeRadius: 0
+--- !u!114 &7414777136143041550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3022909825451118171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
+  id: 0
+  floor: 0
+  fallbackSize: {x: 32, y: 9}
+  spawnPoint: {fileID: 0}
 --- !u!1 &3165455696119932121
 GameObject:
   m_ObjectHideFlags: 0
@@ -2529,7 +2529,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3178225573993913025}
   - component: {fileID: 3521113270839108758}
-  - component: {fileID: 5489924569450873882}
   m_Layer: 0
   m_Name: NightShiftPantry_S01-04
   m_TagString: Untagged
@@ -2615,22 +2614,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &5489924569450873882
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7667780504489913123}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &8954825167933251231
 GameObject:
   m_ObjectHideFlags: 0

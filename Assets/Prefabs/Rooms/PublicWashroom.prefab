@@ -88,6 +88,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6162884210776811749}
   - component: {fileID: 3402584678380356427}
+  - component: {fileID: 1011096241106599558}
   m_Layer: 0
   m_Name: PublicWashroom
   m_TagString: Untagged
@@ -158,6 +159,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 38.5, y: 11}
   m_EdgeRadius: 0
+--- !u!114 &1011096241106599558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1353010289436820319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
+  id: 0
+  floor: 0
+  fallbackSize: {x: 32, y: 9}
+  spawnPoint: {fileID: 0}
 --- !u!1 &2348692821577668861
 GameObject:
   m_ObjectHideFlags: 0
@@ -472,7 +489,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
@@ -550,7 +567,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7079031445191895349}
   - component: {fileID: 4347325403365301245}
-  - component: {fileID: 6522247746239890848}
   m_Layer: 0
   m_Name: PublicWashroom_S01-04
   m_TagString: Untagged
@@ -636,22 +652,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &6522247746239890848
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3136891177818474941}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &3374924150414259805
 GameObject:
   m_ObjectHideFlags: 0
@@ -725,7 +725,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4077167738358754784}
   - component: {fileID: 6335969248949138482}
-  - component: {fileID: 8646731006698839675}
   m_Layer: 0
   m_Name: PublicWashroom_S05-08
   m_TagString: Untagged
@@ -811,22 +810,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &8646731006698839675
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4637357603644547217}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &4674768725118800764
 GameObject:
   m_ObjectHideFlags: 0
@@ -982,7 +965,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}

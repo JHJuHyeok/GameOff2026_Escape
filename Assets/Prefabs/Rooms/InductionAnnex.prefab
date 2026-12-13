@@ -1089,13 +1089,14 @@ GameObject:
   m_Component:
   - component: {fileID: 2745101209615323879}
   - component: {fileID: 3712216603554915405}
+  - component: {fileID: 4442399829143014692}
   m_Layer: 0
   m_Name: InductionAnnex
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2745101209615323879
 Transform:
   m_ObjectHideFlags: 0
@@ -1159,6 +1160,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 38.5, y: 11}
   m_EdgeRadius: 0
+--- !u!114 &4442399829143014692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5216387105770661327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
+  id: 0
+  floor: 0
+  fallbackSize: {x: 32, y: 9}
+  spawnPoint: {fileID: 0}
 --- !u!1 &5251117435889452568
 GameObject:
   m_ObjectHideFlags: 0
@@ -1719,7 +1736,6 @@ GameObject:
   m_Component:
   - component: {fileID: 291893323990611562}
   - component: {fileID: 7265418330791936885}
-  - component: {fileID: 3678716895455869547}
   m_Layer: 0
   m_Name: InductionAnnex_S01-04
   m_TagString: Untagged
@@ -1805,22 +1821,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &3678716895455869547
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5928662003315954678}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &5971320234806333583
 GameObject:
   m_ObjectHideFlags: 0
@@ -2167,7 +2167,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
@@ -2658,7 +2658,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8540673331989676024}
   - component: {fileID: 8355047858996625507}
-  - component: {fileID: 480880634697538545}
   m_Layer: 0
   m_Name: InductionAnnex_S05-08
   m_TagString: Untagged
@@ -2744,22 +2743,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &480880634697538545
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7903862800018338867}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
-  floor: 0
-  fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
 --- !u!1 &7948168695782101130
 GameObject:
   m_ObjectHideFlags: 0
@@ -2915,7 +2898,7 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
-  role: 0
+  role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}

@@ -36,6 +36,7 @@ namespace Ju.Environment
         [SerializeField, Min(1)] private int floorsPerGroup = 3;
         [Tooltip("가장 낮은 층 번호")]
         [SerializeField] private int firstFloor = 1;
+        [NonSerialized] private int lastFloor = 0;
         [Tooltip("그룹 하나의 총 방 개수 최소, 최대값")]
         [SerializeField] private Vector2Int roomsPerGroup = new(5, 7);
         [Tooltip("같은 그룹 방끼리 추가로 문을 연결할 확률")]
@@ -276,6 +277,7 @@ namespace Ju.Environment
                 }
                 pool.Add(prefab);
             }
+            lastFloor = pool.Count;
             return pool;
         }
 
@@ -691,12 +693,12 @@ namespace Ju.Environment
                         case TeleportRole.StairUp:
                             {
                                 int expectUp = r.Floor < lastFloor ? r.Floor + 1 : firstFloor;
-                                if (other.Floor != r.Floor + 1) Fail($"{r.name}: StairUp이 {other.Floor}층으로 연결됨", t); break;
+                                if (other.Floor != r.Floor + 1 && other.Floor != firstFloor) Fail($"{r.name}: StairUp이 {other.Floor}층으로 연결됨", t); break;
                             }
                         case TeleportRole.StairDown:
                             {
                                 int expectDown = r.Floor > firstFloor ? r.Floor - 1 : lastFloor;
-                                if (other.Floor != r.Floor - 1) Fail($"{r.name}: StairDown이 {other.Floor}층으로 연결됨", t); break;
+                                if (other.Floor != r.Floor - 1 && other.Floor != lastFloor) Fail($"{r.name}: StairDown이 {other.Floor}층으로 연결됨", t); break;
                             }
                         default:
                             if (other.Floor != r.Floor) Fail($"{r.name}: 문이 다른 층({other.Floor})으로 연결됨", t);
