@@ -69,7 +69,8 @@ namespace Ju.Player
         {
             if (stats.IsDead) return;
 
-            float h = ReadMoveX();
+            bool sitting = ReadPressedSit();
+            float h = sitting ? 0f : ReadMoveX();
             bool moving = h != 0f;
             bool sprinting = moving && ReadPressedSprint();
 
@@ -81,7 +82,8 @@ namespace Ju.Player
                 FacingDirection = h > 0f ? 1 : -1;
             }
 
-            SetMoveState(!moving ? PlayerMoveState.Idle
+            SetMoveState(sitting ? PlayerMoveState.Sit
+                : !moving ? PlayerMoveState.Idle
                 : sprinting ? PlayerMoveState.Sprint
                 : PlayerMoveState.Walk);
 
@@ -123,6 +125,11 @@ namespace Ju.Player
             var input = InputManager.Instance;
             return input != null && input.SprintPressed;
         }
+        private static bool ReadPressedSit()
+        {
+            var input = InputManager.Instance;
+            return input != null && input.SitPressed;
+        }
         private static bool ReadInteractPressed()
         {
             var input = InputManager.Instance;
@@ -147,6 +154,7 @@ namespace Ju.Player
         // Input System이 비활성 중일 때
         private static float ReadMoveX() => Input.GetAxisRaw("Horizontal");
         private static bool ReadPressedSprint() => Input.GetKey(KeyCode.LeftShift);
+        private static bool ReadPressedSit() => Input.GetKey(KeyCode.C);
         private static bool ReadInteractPressed() => Input.GetKeyDown(KeyCode.E);
         private static bool ReadInventoryPressed() => Input.GetKeyDown(KeyCode.Tab);
         private static int ReadEquipSlotPressed()

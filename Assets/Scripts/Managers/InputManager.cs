@@ -30,6 +30,7 @@ namespace MainSystem
         [SerializeField] private string lookName        = "Look";
         [SerializeField] private string jumpName        = "Jump";
         [SerializeField] private string attackName      = "Attack";
+        [SerializeField] private string sitName         = "Crouch";
         [SerializeField] private string inventoryName   = "Inventory";
         [SerializeField] private string interactName    = "Interact";
         [SerializeField] private string checklistName   = "Checklist";
@@ -38,7 +39,7 @@ namespace MainSystem
         [SerializeField] private string[] equipSlotNames = { "Slot1", "Slot2", "Slot3", "Slot4" };
 
         private InputActionMap _gameplay, _ui;
-        private InputAction _move, _look, _jump, _attack, _inventory, _interact, _checklist,_sprint , _pause;
+        private InputAction _move, _look, _jump, _attack, _sit, _inventory, _interact, _checklist,_sprint , _pause;
         private InputAction[] _equipSlots;
 
         public bool GameplayEnabled { get; private set; }
@@ -56,6 +57,8 @@ namespace MainSystem
 
         public bool AttackPressed   => _attack != null && _attack.WasPressedThisFrame();
         public bool AttackHeld      => _attack != null && _attack.IsPressed();
+
+        public bool SitPressed      => _sit != null && _sit.IsPressed();
 
         public bool InventoryPressed => _inventory != null && _inventory.WasPressedThisFrame();
         public bool InteractPressed => _interact != null && _interact.WasPressedThisFrame();
@@ -98,6 +101,7 @@ namespace MainSystem
             _jump       = _gameplay.FindAction(jumpName, false);
             _sprint     = _gameplay.FindAction(sprintName, false);
             _attack     = _gameplay.FindAction(attackName, false);
+            _sit        = _gameplay.FindAction(sitName, false);
             _interact   = _gameplay.FindAction(interactName, false);
             _pause      = _gameplay.FindAction(pauseName, false);
             _equipSlots = new InputAction[equipSlotNames.Length];

@@ -316,6 +316,7 @@ MonoBehaviour:
   lookName: Look
   jumpName: Jump
   attackName: Attack
+  sitName: Crouch
   inventoryName: Inventory
   interactName: Interact
   checklistName: Checklist
