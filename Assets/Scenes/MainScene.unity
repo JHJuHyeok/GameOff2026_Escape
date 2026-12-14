@@ -732,7 +732,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 3
+  orthographic size: 4
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -775,7 +775,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 057feef4e1bd5a64481fdecb50b8e19e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.CameraSystem.CameraFollow
-  offset: {x: 0, y: 0}
+  offset: {x: 0, y: 2}
   smoothTime: 0.15
   followDeadZone: {x: 0, y: 0}
   boundsPadding: 0
@@ -2098,6 +2098,7 @@ GameObject:
   - component: {fileID: 1829443263}
   - component: {fileID: 1829443262}
   - component: {fileID: 1829443267}
+  - component: {fileID: 1829443269}
   - component: {fileID: 1829443266}
   - component: {fileID: 1829443268}
   m_Layer: 0
@@ -2318,6 +2319,26 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1829443269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1829443261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df83f708cdf387842beacf7e10b335f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Player.PlayerView
+  controller: {fileID: 1829443263}
+  target: {fileID: 1829443264}
+  spriteFacesRight: 0
+  idle: {fileID: 8793639957104055765, guid: 24a78684f8df98b4981add9b518f59c2, type: 3}
+  walk: {fileID: -8296385383580801948, guid: 24bccea38ea34de4fa5d8e39ddbe9ec1, type: 3}
+  sprint: {fileID: -1882347247711912902, guid: 7b40934213e167145bbc91c1fabb118e, type: 3}
+  sit: {fileID: -1780346783942680854, guid: 7dff8e174b4580948ac3f167116ad09f, type: 3}
+  back: {fileID: -4571828015118065507, guid: 4f73467b5daf63448a33033d933ef9df, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

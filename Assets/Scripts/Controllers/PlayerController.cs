@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using Ju.Environment;
 using Ju.RuleSystem;
@@ -8,6 +9,8 @@ using SH.Project.UI.Checklist;
 
 namespace Ju.Player
 {
+    public enum PlayerMoveState { Idle, Walk, Sprint, Sit, Back }
+
     public class PlayerController : MonoBehaviour
     {
         public static PlayerController Instance { get; private set; }
@@ -23,6 +26,9 @@ namespace Ju.Player
         private int movingCount;
         private int interactionLockCount;
 
+        public PlayerMoveState MoveState { get; private set; } = PlayerMoveState.Idle;
+        public int FacingDirection { get; private set; } = 1;
+        public event Action<PlayerMoveState> MoveStateChanged;
         public int CurrentFloor { get; private set; }
         public RoomSpace CurrentSpace { get; set; }
         public PlayerInventory Inventories { get; private set; }
@@ -64,13 +70,20 @@ namespace Ju.Player
             if (stats.IsDead) return;
 
             float h = ReadMoveX();
-            if (h != 0f)
+            bool moving = h != 0f;
+            bool sprinting = moving && ReadPressedSprint();
+
+            if (moving)
             {
                 float speed = moveSpeed * stats.MoveSpeedMultiplier;
-                if (ReadPressedSprint()) speed *= sprintMultiplier;
+                if (sprinting) speed *= sprintMultiplier;
                 transform.Translate(Vector3.right * h * speed * Time.deltaTime);
+                FacingDirection = h > 0f ? 1 : -1;
             }
 
+            SetMoveState(!moving ? PlayerMoveState.Idle
+                : sprinting ? PlayerMoveState.Sprint
+                : PlayerMoveState.Walk);
 
             if (ReadInventoryPressed() && InventoryPanel.Instance != null)
                 InventoryPanel.Instance.ToggleInventory();
@@ -151,6 +164,13 @@ namespace Ju.Player
             // 입력 차단
             // 사망 UI
             // 게임 오버 처리
+        }
+
+        private void SetMoveState(PlayerMoveState next)
+        {
+            if (MoveState == next) return;
+            MoveState = next;
+            MoveStateChanged?.Invoke(next);
         }
 
         // ---------------- 상호작용 ----------------
