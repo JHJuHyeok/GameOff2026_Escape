@@ -42,7 +42,7 @@ MonoBehaviour:
     action: 1
     target:
       kind: 0
-      specificId: 0
+      specificId: 500771
       restrictFloor: 0
       floor: 0
       subtype: 0
@@ -75,7 +75,7 @@ MonoBehaviour:
   useRandomRooms: 0
   randomRoomCount: {x: 3, y: 3}
   excludeStartRoom: 1
-  requiredRoomIds: 00000000
+  requiredRoomIds: 8f130000
   onActivated: []
   onTrigger:
   - {fileID: 11400000, guid: d3ff2d773004513499d971da6f564eaf, type: 2}

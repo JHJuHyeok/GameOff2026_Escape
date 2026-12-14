@@ -65,7 +65,7 @@ MonoBehaviour:
   useRandomRooms: 0
   randomRoomCount: {x: 3, y: 3}
   excludeStartRoom: 1
-  requiredRoomIds: 00000000
+  requiredRoomIds: 8d130000
   onActivated:
   - {fileID: 11400000, guid: c8bbe556814c5704286387c7a735232d, type: 2}
   onTrigger: []

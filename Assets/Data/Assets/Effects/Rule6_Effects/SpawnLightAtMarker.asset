@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SpawnLightAtMarker
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.SpawnLightAtMarkerEffect
   designerNote: "\uB9C8\uCEE4\uC5D0 \uAD11\uC6D0 \uC124\uCE58"
-  markerId: 0
+  markerId: 500771
   radius: 3
   softness: 0.35
   duration: 0

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Ju.RuleSystem.PlaceItemInRandomContainerEffect
   designerNote: "\uD2B9\uC815 ID\uC758 \uC544\uC774\uD15C \uB79C\uB364\uD55C \uCEE8\uD14C\uC774\uB108\uC5D0
     \uB4F1\uC7A5\uC2DC\uD0A4\uAE30"
-  item: {fileID: 0}
+  item: {fileID: 11400000, guid: 0ea55cc2ee2556240ba036f3b4a1b136, type: 2}
   count: 1
   includeDisabledContainers: 0

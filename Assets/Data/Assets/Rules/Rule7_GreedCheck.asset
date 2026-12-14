@@ -55,7 +55,7 @@ MonoBehaviour:
   useRandomRooms: 0
   randomRoomCount: {x: 3, y: 3}
   excludeStartRoom: 1
-  requiredRoomIds: 00000000
+  requiredRoomIds: 96130000
   onActivated: []
   onTrigger: []
   onFulfilled: []
@@ -65,7 +65,7 @@ MonoBehaviour:
       action: 4
       target:
         kind: 5
-        specificId: 0
+        specificId: 5014
         restrictFloor: 0
         floor: 0
         subtype: 0
@@ -100,7 +100,7 @@ MonoBehaviour:
       action: 5
       target:
         kind: 5
-        specificId: 0
+        specificId: 5014
         restrictFloor: 0
         floor: 0
         subtype: 0
