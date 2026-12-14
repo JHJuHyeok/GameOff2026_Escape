@@ -111,6 +111,7 @@ Transform:
   m_Children:
   - {fileID: 7079031445191895349}
   - {fileID: 4077167738358754784}
+  - {fileID: 9008055318552688432}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &3402584678380356427
@@ -171,7 +172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
+  id: 5013
   floor: 0
   fallbackSize: {x: 32, y: 9}
   spawnPoint: {fileID: 0}
@@ -326,7 +327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50132
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -1047,6 +1048,51 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.5, y: 5}
   m_EdgeRadius: 0
+--- !u!1 &5415694605332653867
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9008055318552688432}
+  - component: {fileID: 1644775709590387973}
+  m_Layer: 0
+  m_Name: SitPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9008055318552688432
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5415694605332653867}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6162884210776811749}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1644775709590387973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5415694605332653867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05068300d6de9e74a841a6343215b9a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.WorldMarker
+  id: 501371
 --- !u!1 &5562737980892061328
 GameObject:
   m_ObjectHideFlags: 0
@@ -1198,7 +1244,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50131
   singleUse: 1
   requirements: []
   cancelDistance: 1.5

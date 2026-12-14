@@ -507,6 +507,37 @@ MonoBehaviour:
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!1 &4026399281150758351
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3575677159968774614}
+  m_Layer: 0
+  m_Name: SpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3575677159968774614
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4026399281150758351}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -7, y: -2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6146844682493995688}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4040229685433514738
 GameObject:
   m_ObjectHideFlags: 0
@@ -575,6 +606,7 @@ Transform:
   - {fileID: 5902376135371593161}
   - {fileID: 7443486315524100336}
   - {fileID: 1306927563118703724}
+  - {fileID: 3575677159968774614}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3490735001162323897
@@ -648,10 +680,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
+  id: 5001
   floor: 0
   fallbackSize: {x: 16, y: 9}
-  spawnPoint: {fileID: 0}
+  spawnPoint: {fileID: 3575677159968774614}
 --- !u!61 &1399818867224910428
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -882,7 +914,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50011
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -1041,7 +1073,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50011
   singleUse: 1
   requirements: []
   cancelDistance: 1.5

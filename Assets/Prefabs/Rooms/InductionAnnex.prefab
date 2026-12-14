@@ -151,7 +151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50097
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -533,7 +533,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50095
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -880,7 +880,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 500910
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -1071,7 +1071,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50093
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -1172,7 +1172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7302703c2b25cb6479b511d13beb84e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.RoomSpace
-  id: 0
+  id: 5009
   floor: 0
   fallbackSize: {x: 32, y: 9}
   spawnPoint: {fileID: 0}
@@ -1327,7 +1327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50094
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -1522,7 +1522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 500911
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -2004,7 +2004,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50098
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -2322,7 +2322,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50096
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -2481,7 +2481,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50092
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -2640,7 +2640,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50091
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
@@ -3085,7 +3085,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 978ed3dda2e0b41488fea0d59dcd5656, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Environment.ContainerObject
-  id: 0
+  id: 50099
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
