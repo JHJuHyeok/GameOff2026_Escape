@@ -201,6 +201,7 @@ GameObject:
   - component: {fileID: 7010375429591151455}
   - component: {fileID: 5732844936289244029}
   - component: {fileID: 6113334042883739618}
+  - component: {fileID: 3145170726364998694}
   m_Layer: 0
   m_Name: Door_Threshold_Left_0
   m_TagString: Untagged
@@ -348,6 +349,22 @@ MonoBehaviour:
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &3145170726364998694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2657724404826794507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 7010375429591151455}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &2673566420482536603
 GameObject:
   m_ObjectHideFlags: 0
@@ -360,6 +377,7 @@ GameObject:
   - component: {fileID: 1494783344312161640}
   - component: {fileID: 7421162147908245986}
   - component: {fileID: 7941943426847143180}
+  - component: {fileID: 4216454332181807916}
   m_Layer: 0
   m_Name: Door_Threshold_Right_0
   m_TagString: Untagged
@@ -507,6 +525,22 @@ MonoBehaviour:
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &4216454332181807916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2673566420482536603}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 1494783344312161640}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &4026399281150758351
 GameObject:
   m_ObjectHideFlags: 0
@@ -775,6 +809,7 @@ GameObject:
   - component: {fileID: 5826241890569673607}
   - component: {fileID: 7319411805864869374}
   - component: {fileID: 7673231631352532648}
+  - component: {fileID: 3183554485135926437}
   m_Layer: 0
   m_Name: CentralCorridor_02A_Inventorypouch_0 (1)
   m_TagString: Untagged
@@ -922,6 +957,22 @@ MonoBehaviour:
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &3183554485135926437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8727891728919124511}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 5826241890569673607}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &8833359334323698635
 GameObject:
   m_ObjectHideFlags: 0
@@ -934,6 +985,7 @@ GameObject:
   - component: {fileID: 5503825921399524903}
   - component: {fileID: 7724823181611974611}
   - component: {fileID: 4371562957621834461}
+  - component: {fileID: 2151314479795588830}
   m_Layer: 0
   m_Name: CentralCorridor_02A_Inventorypouch_0
   m_TagString: Untagged
@@ -1081,3 +1133,19 @@ MonoBehaviour:
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &2151314479795588830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8833359334323698635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 5503825921399524903}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0

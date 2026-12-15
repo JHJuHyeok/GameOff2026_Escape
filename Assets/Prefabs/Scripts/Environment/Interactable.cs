@@ -34,9 +34,10 @@ namespace Ju.Environment
         [Tooltip("이 거리보다 멀어지면 취소. 플레이어 interactRadius보다 클 것.")]
         [SerializeField] protected float cancelDistance = 1.5f;
         
-        private bool used;
+        private bool used, outlineShown;
         private Coroutine running;
         private PlayerController activePlayer;
+        private SpriteOutlineView outlineView;
 
         protected Collider2D Col { get; private set; }
 
@@ -44,6 +45,7 @@ namespace Ju.Environment
         public virtual TargetKind Kind => TargetKind.Object;
         public IReadOnlyList<ItemRequirement> Requirements => requirements;
         public bool IsInteracting => running != null;
+        public bool CanHighlight => CanInteract && !IsInteracting;
 
         // 플레이어와 무관한 상호작용 가능 여부
         public virtual bool CanInteract => !(singleUse && used);
@@ -57,7 +59,13 @@ namespace Ju.Environment
         protected abstract void OnInteract(PlayerController player);
         protected virtual void OnInteractionCancled() { }
 
-        protected virtual void Awake() => Col = GetComponent<Collider2D>();
+        protected virtual void Awake()
+        {
+            Col = GetComponent<Collider2D>();
+            if (outlineView == null)
+                if (TryGetComponent<SpriteOutlineView>(out var outline))
+                    outlineView = outline;
+        }
 
         protected virtual void OnValidate()
         {
@@ -65,7 +73,12 @@ namespace Ju.Environment
                 requirements.RemoveRange(MaxRequirement, requirements.Count - MaxRequirement);
         }
 
-        protected virtual void OnDisable() => CancelInteraction();
+        protected virtual void OnDisable()
+        {
+            CancelInteraction();
+            SetOutline(false);
+            outlineShown = false;
+        }
 
         // ---------------- 진입점 ----------------
         public void Interact(PlayerController player)
@@ -84,6 +97,8 @@ namespace Ju.Environment
                 }
                 duration = ItemTime + ExtraDuration;
             }
+
+            SetOutline(false);
 
             if (duration <= 0f)
             {
@@ -221,6 +236,19 @@ namespace Ju.Environment
             {
                 view.Hide();
             }
+        }
+
+        /// 아웃라인 표시 여부
+        public void SetOutline(bool focused)
+        {
+            bool show = focused && CanHighlight;
+            if (outlineShown == show) return;
+
+            outlineShown = show;
+            if (outlineView == null) return;
+
+            if (show) outlineView.Show();
+            else outlineView.Hide();
         }
 
         /// 규칙 시스템에 의한 상호작용 이벤트 발행. 발행 시점은 파생 클래스에서 작성

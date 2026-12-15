@@ -26,6 +26,10 @@ namespace Ju.Player
         private int movingCount;
         private int interactionLockCount;
 
+        private readonly Collider2D[] hitBuffer = new Collider2D[16];
+        private ContactFilter2D interactFilter;
+        private Interactable focusedInteractable;
+
         public PlayerMoveState MoveState { get; private set; } = PlayerMoveState.Idle;
         public int FacingDirection { get; private set; } = 1;
         public event Action<PlayerMoveState> MoveStateChanged;
@@ -53,6 +57,8 @@ namespace Ju.Player
             Inventories = new PlayerInventory(maxWeight, hardWeightLimit);
             Inventory = new GridInventory(inventorySize.x, inventorySize.y, "player");
             Inventories.Add(Inventory);
+
+            interactFilter = new ContactFilter2D { useTriggers = Physics2D.queriesHitTriggers };
 
             var itemUser = GetComponent<PlayerItemUser>();
             Equipment = new PlayerEquipment(this, itemUser);
@@ -102,6 +108,8 @@ namespace Ju.Player
 
             if (ReadChecklistPressed() && ChecklistView.Instance != null)
                 ChecklistView.Instance.Toggle();
+
+
         }
 
         private void OnDestroy()
@@ -109,6 +117,11 @@ namespace Ju.Player
             if (Instance == this) Instance = null;
             Equipment?.Unbind();
             if (stats != null) stats.Died -= OnDied;
+        }
+
+        private void OnDisable()
+        {
+            ClearInteractionFocus();
         }
 
         // ---------------- 입력 읽기 ----------------
@@ -168,6 +181,7 @@ namespace Ju.Player
 
         private void OnDied()
         {
+            ClearInteractionFocus();
             Equipment.Deactivate();
             // 입력 차단
             // 사망 UI
@@ -182,20 +196,54 @@ namespace Ju.Player
         }
 
         // ---------------- 상호작용 ----------------
+        private Interactable FindBestInteractable()
+        {
+            int count = Physics2D.OverlapCircle(transform.position, interactRadius, interactFilter, hitBuffer);
+
+            Interactable best = null;
+            float bestSqrDist = float.MaxValue;
+
+            for (int i = 0; i < count; i++)
+            {
+                var col = hitBuffer[i];
+                if (!col.TryGetComponent(out Interactable it) || !it.CanInteract) continue;
+
+                float d = ((Vector2)col.transform.position - (Vector2)transform.position).sqrMagnitude;
+                if (d < bestSqrDist) { best = it; bestSqrDist = d; }
+            }
+            return best;
+        }
+
         private void TryInteract()
         {
-            Interactable best = null; float bestDict = float.MaxValue;
-            foreach (var col in Physics2D.OverlapCircleAll(transform.position, interactRadius))
-            {
-                if (!col.TryGetComponent(out Interactable it) || !it.CanInteract) continue;
-                float d = ((Vector2)col.transform.position - (Vector2)transform.position).sqrMagnitude;
-                if (d < bestDict) { best = it; bestDict = d; }
-            }
-            if (best != null)
-            {
-                if (best is TeleportObject) movingCount++;
-                best.Interact(this);
-            }
+            var best = FindBestInteractable();
+            if (best == null) return;
+
+            if (best is TeleportObject) movingCount++;
+            best.Interact(this);
+        }
+
+        private void UpdateInteractionFocus()
+        {
+            Interactable next = null;
+
+            if (CurrentInteraction == null && !InventoryPanel.IsContainerOpen)
+                next = FindBestInteractable();
+
+            if (focusedInteractable != null && focusedInteractable != next)
+                focusedInteractable.SetOutline(false);
+
+            focusedInteractable = next;
+
+            if (next != null)
+                next.SetOutline(true);
+        }
+
+        private void ClearInteractionFocus()
+        {
+            if (focusedInteractable != null)
+                focusedInteractable.SetOutline(false);
+            focusedInteractable = null;
         }
 
         public void TeleportTo(Vector3 position, int floor)
