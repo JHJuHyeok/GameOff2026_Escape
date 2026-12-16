@@ -48,6 +48,7 @@ GameObject:
   - component: {fileID: 8452210563094826604}
   - component: {fileID: 5011305160683490474}
   - component: {fileID: 901149697799276594}
+  - component: {fileID: 1885433804939149536}
   m_Layer: 0
   m_Name: RecordsOffice_01A_Filingcabinet_0
   m_TagString: Untagged
@@ -96,7 +97,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -191,10 +192,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 1885433804939149536}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &1885433804939149536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 676166767871053803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 8452210563094826604}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &1203081085109056139
 GameObject:
   m_ObjectHideFlags: 0
@@ -207,6 +225,7 @@ GameObject:
   - component: {fileID: 332461329004607267}
   - component: {fileID: 1956018511779557554}
   - component: {fileID: 8492482532191276265}
+  - component: {fileID: 2608245527809126008}
   m_Layer: 0
   m_Name: Door_Threshold_Right_0
   m_TagString: Untagged
@@ -255,7 +274,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -350,10 +369,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 2608245527809126008}
   role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &2608245527809126008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1203081085109056139}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 332461329004607267}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &1277052681100702178
 GameObject:
   m_ObjectHideFlags: 0
@@ -399,6 +435,7 @@ GameObject:
   - component: {fileID: 2184357636902671456}
   - component: {fileID: 6944244487255362473}
   - component: {fileID: 3869320937246038502}
+  - component: {fileID: 3380424090125014705}
   m_Layer: 0
   m_Name: RecordsOffice_03A_Accountspedestal_0
   m_TagString: Untagged
@@ -447,7 +484,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -542,10 +579,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 3380424090125014705}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &3380424090125014705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740974538486565771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 2184357636902671456}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &3159277838519066839
 GameObject:
   m_ObjectHideFlags: 0
@@ -636,6 +690,7 @@ GameObject:
   - component: {fileID: 703285178957043026}
   - component: {fileID: 4077993739278813898}
   - component: {fileID: 4338637025054056242}
+  - component: {fileID: 7540718961433432883}
   m_Layer: 0
   m_Name: RecordsOffice_02A_Supplieslocker_0
   m_TagString: Untagged
@@ -684,7 +739,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -779,10 +834,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 7540718961433432883}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &7540718961433432883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3643084855615911672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 703285178957043026}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &3785055850712865740
 GameObject:
   m_ObjectHideFlags: 0
@@ -859,6 +931,7 @@ GameObject:
   - component: {fileID: 6983433081589621158}
   - component: {fileID: 7218673807636729569}
   - component: {fileID: 4961376942451642982}
+  - component: {fileID: 7093789027967477695}
   m_Layer: 0
   m_Name: RecordsOffice_03B_Officesafe_0
   m_TagString: Untagged
@@ -907,7 +980,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1002,10 +1075,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 7093789027967477695}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &7093789027967477695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5011767820501525532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 6983433081589621158}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &6957691746809731249
 GameObject:
   m_ObjectHideFlags: 0
@@ -1018,6 +1108,7 @@ GameObject:
   - component: {fileID: 1099278474806410747}
   - component: {fileID: 8748933219418345356}
   - component: {fileID: 5121000577336799640}
+  - component: {fileID: 3527699273954150909}
   m_Layer: 0
   m_Name: RecordsOffice_04A_Dispatchtrunk_0
   m_TagString: Untagged
@@ -1066,7 +1157,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1161,10 +1252,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 3527699273954150909}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &3527699273954150909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6957691746809731249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 1099278474806410747}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &7624811202916105449
 GameObject:
   m_ObjectHideFlags: 0
@@ -1255,6 +1363,7 @@ GameObject:
   - component: {fileID: 7909318649231508403}
   - component: {fileID: 7906024498795029216}
   - component: {fileID: 4422412454419349553}
+  - component: {fileID: 2609364705220986007}
   m_Layer: 0
   m_Name: Door_Threshold_Left_0
   m_TagString: Untagged
@@ -1303,7 +1412,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1398,10 +1507,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 2609364705220986007}
   role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &2609364705220986007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7931763020708846832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 7909318649231508403}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &8647171157346394938
 GameObject:
   m_ObjectHideFlags: 0

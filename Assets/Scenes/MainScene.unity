@@ -3546,7 +3546,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Ju.Player.PlayerController
   moveSpeed: 4
   sprintMultiplier: 1.5
-  interactRadius: 1
+  interactRadius: 0.5
   inventorySize: {x: 10, y: 10}
   maxWeight: 30
   hardWeightLimit: 0

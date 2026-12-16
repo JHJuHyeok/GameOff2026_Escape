@@ -89,6 +89,8 @@ GameObject:
   - component: {fileID: 6162884210776811749}
   - component: {fileID: 3402584678380356427}
   - component: {fileID: 1011096241106599558}
+  - component: {fileID: 6013204305513152824}
+  - component: {fileID: 5506095445823188674}
   m_Layer: 0
   m_Name: PublicWashroom
   m_TagString: Untagged
@@ -176,6 +178,81 @@ MonoBehaviour:
   floor: 0
   fallbackSize: {x: 32, y: 9}
   spawnPoint: {fileID: 0}
+--- !u!212 &6013204305513152824
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1353010289436820319}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &5506095445823188674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1353010289436820319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 6013204305513152824}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &2348692821577668861
 GameObject:
   m_ObjectHideFlags: 0
@@ -188,6 +265,7 @@ GameObject:
   - component: {fileID: 3119278487104643237}
   - component: {fileID: 7803277615326105638}
   - component: {fileID: 3301865994754473591}
+  - component: {fileID: 6327093013124524563}
   m_Layer: 0
   m_Name: PublicWashroom_04B_Sanitarybin_0
   m_TagString: Untagged
@@ -236,7 +314,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -331,10 +409,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 6327093013124524563}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &6327093013124524563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2348692821577668861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 3119278487104643237}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &2747970229538463147
 GameObject:
   m_ObjectHideFlags: 0
@@ -347,6 +442,7 @@ GameObject:
   - component: {fileID: 3391634488778932629}
   - component: {fileID: 3986604486747614772}
   - component: {fileID: 553853103267609215}
+  - component: {fileID: 6997910279280242824}
   m_Layer: 0
   m_Name: Door_Threshold_Left_0
   m_TagString: Untagged
@@ -395,7 +491,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -490,10 +586,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 6997910279280242824}
   role: 3
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &6997910279280242824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2747970229538463147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 3391634488778932629}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &2993741787006372428
 GameObject:
   m_ObjectHideFlags: 0
@@ -823,6 +936,7 @@ GameObject:
   - component: {fileID: 8751556885845032703}
   - component: {fileID: 7960927210788034857}
   - component: {fileID: 8566825851572699100}
+  - component: {fileID: 3171761466414014366}
   m_Layer: 0
   m_Name: Door_Threshold_Right_0
   m_TagString: Untagged
@@ -871,7 +985,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -966,10 +1080,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 3171761466414014366}
   role: 4
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &3171761466414014366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4674768725118800764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 8751556885845032703}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &4862336940360877454
 GameObject:
   m_ObjectHideFlags: 0
@@ -1105,6 +1236,7 @@ GameObject:
   - component: {fileID: 4440032917463691991}
   - component: {fileID: 6901122218979047069}
   - component: {fileID: 7011124082307441280}
+  - component: {fileID: 1027358923202289547}
   m_Layer: 0
   m_Name: PublicWashroom_02A_Janitorsupplycase_0
   m_TagString: Untagged
@@ -1153,7 +1285,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1248,10 +1380,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 1027358923202289547}
   gridSize: {x: 4, y: 3}
   loot: []
   searchDuration: 0
   gateOnlyFirstOpen: 1
+--- !u!114 &1027358923202289547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5562737980892061328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 4440032917463691991}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &5986208991466165571
 GameObject:
   m_ObjectHideFlags: 0
@@ -1296,6 +1445,7 @@ GameObject:
   - component: {fileID: 2808620660438649204}
   - component: {fileID: 3986149864077466163}
   - component: {fileID: 8795218702057442707}
+  - component: {fileID: 3868495292976567872}
   m_Layer: 0
   m_Name: Door_WallDoor_0
   m_TagString: Untagged
@@ -1344,7 +1494,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 69aa63b419f6b134ba073941847327ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1439,10 +1589,27 @@ MonoBehaviour:
   singleUse: 1
   requirements: []
   cancelDistance: 1.5
+  outlineView: {fileID: 3868495292976567872}
   role: 0
   destination: {fileID: 0}
   destinationFloor: 0
   arrivalPoint: {fileID: 0}
+--- !u!114 &3868495292976567872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7434520457718375037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763201d745efc0f47a28d1f1a959c648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutlineView
+  _targetRenderer: {fileID: 2808620660438649204}
+  _outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  _outlineWidth: 1
+  _showOnEnable: 0
 --- !u!1 &7765881535896493410
 GameObject:
   m_ObjectHideFlags: 0

@@ -54,6 +54,7 @@ namespace Ju.Environment
 
         public TeleportObject[] FindTeleporters() => GetComponentsInChildren<TeleportObject>(true);
         public ContainerObject[] FindContainers() => GetComponentsInChildren<ContainerObject>(true);
+        public Interactable[] FindInteractables() => GetComponentsInChildren<Interactable>(true);
 
         /// ContainerObject가 3개 이상이면 랜덤하게 2개 이상(최대 전부) 활성화
         /// 3개 미만이면 전부 활성 상태 유지

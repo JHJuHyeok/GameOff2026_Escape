@@ -34,10 +34,12 @@ namespace Ju.Environment
         [Tooltip("이 거리보다 멀어지면 취소. 플레이어 interactRadius보다 클 것.")]
         [SerializeField] protected float cancelDistance = 1.5f;
         
-        private bool used, outlineShown;
+        [Header("Outline")]
+        [SerializeField] private SpriteOutlineView outlineView;
+
+        private bool used, outlineShown, outlineSearched;
         private Coroutine running;
         private PlayerController activePlayer;
-        private SpriteOutlineView outlineView;
 
         protected Collider2D Col { get; private set; }
 
@@ -62,6 +64,11 @@ namespace Ju.Environment
         protected virtual void Awake()
         {
             Col = GetComponent<Collider2D>();
+            ResolveOutlineView();
+        }
+
+        protected virtual void OnEnable()
+        {
             if (outlineView == null)
                 if (TryGetComponent<SpriteOutlineView>(out var outline))
                     outlineView = outline;
@@ -71,6 +78,9 @@ namespace Ju.Environment
         {
             if (requirements.Count > MaxRequirement)
                 requirements.RemoveRange(MaxRequirement, requirements.Count - MaxRequirement);
+
+            if (outlineView == null)
+                outlineView = GetComponent<SpriteOutlineView>();
         }
 
         protected virtual void OnDisable()
@@ -238,15 +248,26 @@ namespace Ju.Environment
             }
         }
 
+        // outlineView가 비어있을 때 탐색
+        public bool ResolveOutlineView(bool force = false)
+        {
+            if (outlineView != null) return true;
+            if (outlineSearched && !force) return false;
+
+            outlineSearched = true;
+            outlineView = GetComponent<SpriteOutlineView>();
+            return outlineView != null;
+        }
+
         /// 아웃라인 표시 여부
         public void SetOutline(bool focused)
         {
             bool show = focused && CanHighlight;
             if (outlineShown == show) return;
 
-            outlineShown = show;
-            if (outlineView == null) return;
+            if (!ResolveOutlineView()) return;
 
+            outlineShown = show;
             if (show) outlineView.Show();
             else outlineView.Hide();
         }

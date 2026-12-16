@@ -120,6 +120,7 @@ namespace Ju.Environment
         private RoomSpace startPrefab;
         private Transform root;
         private bool usedPool;
+        private bool warnMissingOutlineView = true;
 
         private void Start()
         {
@@ -605,6 +606,22 @@ namespace Ju.Environment
             // ContainerObject 랜덤 활성화
             foreach (var n in plan.Nodes)
                 n.Instance.ApplyRandomContainers(rng);
+
+            int missingOutline = 0;
+            foreach (var n in plan.Nodes)
+            {
+                foreach (var it in n.Instance.FindInteractables())
+                {
+                    if (it.ResolveOutlineView(force: true)) continue;
+
+                    missingOutline++;
+                    if (warnMissingOutlineView)
+                        Debug.LogWarning($"[MapGenerator] {n.Instance.name}/{it.name}: SpriteOutlineView를 찾지 못했습니다. " +
+                                         "프리팹에 컴포넌트가 저장되어 있는지 확인하세요.", it);
+                }
+            }
+            if (missingOutline > 0)
+                Debug.Log($"[MapGenerator] 아웃라인 View가 없는 Interactable {missingOutline}개");
         }
 
         /// 층마다 한 줄로 배치. 같은 층의 방들은 바닥 정렬, 가로 중앙 정렬.

@@ -109,7 +109,7 @@ namespace Ju.Player
             if (ReadChecklistPressed() && ChecklistView.Instance != null)
                 ChecklistView.Instance.Toggle();
 
-
+            UpdateInteractionFocus();
         }
 
         private void OnDestroy()
@@ -206,7 +206,7 @@ namespace Ju.Player
             for (int i = 0; i < count; i++)
             {
                 var col = hitBuffer[i];
-                if (!col.TryGetComponent(out Interactable it) || !it.CanInteract) continue;
+                if (!col.TryGetComponent(out Interactable it) || !it.CanInteract || !it.isActiveAndEnabled) continue;
 
                 float d = ((Vector2)col.transform.position - (Vector2)transform.position).sqrMagnitude;
                 if (d < bestSqrDist) { best = it; bestSqrDist = d; }
